@@ -1,7 +1,7 @@
-# GreenMANA
+﻿# GreenMANA
 
 [![tests](https://github.com/petro-tshakwanda/greenmana/actions/workflows/tests.yml/badge.svg)](https://github.com/petro-tshakwanda/greenmana/actions/workflows/tests.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24711280.svg)](https://doi.org/10.5281/zenodo.24711280)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.NEWNUMBER.svg)](https://doi.org/10.5281/zenodo.NEWNUMBER)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Predictive, energy- and equity-aware multi-agent management for sustainable and inclusive
@@ -30,7 +30,7 @@ cables of bundled links and negotiate sleeping through a Contract-Net.
 | `paper/` | LaTeX manuscript (MDPI template), figures and generated tables |
 | `GUIDE.md` | step-by-step instructions for Windows 11 |
 
-## Quick start (Python ≥ 3.10)
+## Quick start (Python â‰¥ 3.10)
 
 ```bash
 python -m venv .venv
