@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software or its results, please cite it as below."
 title: "GreenMANA: predictive, energy- and equity-aware multi-agent network management simulator"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-01
 license: MIT
 repository-code: "https://github.com/petro-tshakwanda/greenmana"
@@ -27,6 +27,15 @@ authors:
     affiliation: University of New Mexico
   - family-names: Ali
     given-names: Abid M.
+    affiliation: University of New Mexico
+  - family-names: Zhang
+    given-names: Jin
+    affiliation: University of New Mexico
+  - family-names: Chen
+    given-names: Yie Sheng
+    affiliation: University of New Mexico
+  - family-names: Li
+    given-names: Zhirun
     affiliation: University of New Mexico
   - family-names: Kumar
     given-names: Harsh

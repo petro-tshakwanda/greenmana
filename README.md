@@ -1,4 +1,4 @@
-﻿# GreenMANA
+# GreenMANA
 
 [![tests](https://github.com/petro-tshakwanda/greenmana/actions/workflows/tests.yml/badge.svg)](https://github.com/petro-tshakwanda/greenmana/actions/workflows/tests.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24711280.svg)](https://doi.org/10.5281/zenodo.24711280)
@@ -8,8 +8,8 @@
 backbone networks.** Simulator, experiment scripts, configuration and all raw results
 supporting the article:
 
-> P. M. Tshakwanda, H. B. Tsegaye, A. Karukutla, R. Almaayn, A. M. Ali, H. Kumar and
-> M. Devetsikiotis, "GreenMANA: Predictive, Energy- and Equity-Aware Multi-Agent Management
+> P. M. Tshakwanda, H. B. Tsegaye, A. Karukutla, R. Almaayn, A. M. Ali, J. Zhang, Y. S. Chen,
+> Z. Li, H. Kumar and M. Devetsikiotis, "GreenMANA: Predictive, Energy- and Equity-Aware Multi-Agent Management
 > for Sustainable and Inclusive Backbone Networks," submitted to *Network* (MDPI), 2026.
 
 GreenMANA (Green **M**ulti-**A**gent-based autonomic **N**etwork management **A**rchitecture)
@@ -30,7 +30,7 @@ cables of bundled links and negotiate sleeping through a Contract-Net.
 | `paper/` | LaTeX manuscript (MDPI template), figures and generated tables |
 | `GUIDE.md` | step-by-step instructions for Windows 11 |
 
-## Quick start (Python â‰¥ 3.10)
+## Quick start (Python ≥ 3.10)
 
 ```bash
 python -m venv .venv
