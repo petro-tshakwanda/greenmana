@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# LaTeX build files
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.synctex.gz
+paper/Definitions/*-eps-converted-to.pdf
+
+# Third-party / large / private data (re-created with the scripts in tools/)
+data/abilene/
+data/abilene_real_trace.csv
+data/campus_trace.csv
+data/packets.csv
+data/prefix_map.csv
+*.pcap
+*.pcapng
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Manuscript sources are kept private until the article is accepted
+# (delete these three lines after acceptance to publish them too)
+paper/manuscript.tex
+paper/manuscript.pdf
+paper/references_src.tex

@@ -1,0 +1,44 @@
+{
+  "title": "GreenMANA: predictive, energy- and equity-aware multi-agent network management simulator (code, scripts and results)",
+  "upload_type": "software",
+  "description": "Simulator, experiment scripts, configuration and all raw results supporting the article 'GreenMANA: Predictive, Energy- and Equity-Aware Multi-Agent Management for Sustainable and Inclusive Backbone Networks' (submitted to MDPI Network). Includes the per-node forecasters, FIPA-ACL agents, centralized and static baselines, synthetic and trace-driven experiments, and the CSV results used for every table and figure.",
+  "license": "MIT",
+  "keywords": [
+    "multi-agent systems",
+    "energy-aware traffic engineering",
+    "green networking",
+    "network equity",
+    "network simulation"
+  ],
+  "creators": [
+    {
+      "name": "Tshakwanda, Petro M.",
+      "affiliation": "University of New Mexico"
+    },
+    {
+      "name": "Tsegaye, Henok B.",
+      "affiliation": "University of New Mexico"
+    },
+    {
+      "name": "Karukutla, Ashok",
+      "affiliation": "University of New Mexico"
+    },
+    {
+      "name": "Almaayn, Raddad",
+      "affiliation": "University of New Mexico"
+    },
+    {
+      "name": "Ali, Abid M.",
+      "affiliation": "University of New Mexico"
+    },
+    {
+      "name": "Kumar, Harsh",
+      "affiliation": "University of Indianapolis"
+    },
+    {
+      "name": "Devetsikiotis, Michael",
+      "affiliation": "University of New Mexico"
+    }
+  ],
+  "notes": "Partially funded by the DREAM Research Center under NSF E-RISE RII Award OIA-2417062."
+}
