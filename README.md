@@ -1,7 +1,7 @@
-﻿# GreenMANA
+# GreenMANA
 
 [![tests](https://github.com/petro-tshakwanda/greenmana/actions/workflows/tests.yml/badge.svg)](https://github.com/petro-tshakwanda/greenmana/actions/workflows/tests.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.NEWNUMBER.svg)](https://doi.org/10.5281/zenodo.NEWNUMBER)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24711874.svg)](https://doi.org/10.5281/zenodo.24711874)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Predictive, energy- and equity-aware multi-agent management for sustainable and inclusive
@@ -22,7 +22,7 @@ cables of bundled links and negotiate sleeping through a Contract-Net.
 | Path | Content |
 |---|---|
 | `greenmana/` | simulator package (topologies, traffic, forecasters, FIPA-ACL agents, controllers) |
-| `experiments/` | `run_all.py` (all paper experiments), `run_trace.py` (measured traffic), `make_figures.py`, `make_tables.py` |
+| `experiments/` | `run_all.py` (all paper experiments), `run_trace.py` (measured traffic), `run_tuning.py` (hyperparameter tuning study), `run_coverage.py` (calibration of the forecast margin), `make_figures.py`, `make_tables.py` |
 | `tools/` | converters for the measured Abilene matrices and for campus packet captures |
 | `data/` | Abilene topology and campus templates (third-party traffic data are not redistributed) |
 | `results/` | raw CSV results behind every table and figure of the article (`steps/`: per-5-min traces, seed 0) |
@@ -30,7 +30,7 @@ cables of bundled links and negotiate sleeping through a Contract-Net.
 | `paper/` | LaTeX manuscript (MDPI template), figures and generated tables |
 | `GUIDE.md` | step-by-step instructions for Windows 11 |
 
-## Quick start (Python â‰¥ 3.10)
+## Quick start (Python ≥ 3.10)
 
 ```bash
 python -m venv .venv
@@ -40,6 +40,8 @@ python -m pytest -q                                   # 4 smoke tests
 python experiments/run_all.py --exp all --workers 4   # all experiments -> results/
 python experiments/make_figures.py                    # -> paper/figures/
 python experiments/make_tables.py                     # -> paper/tables/
+python experiments/run_tuning.py --seeds 3 --workers 2   # forecaster tuning study -> results/tuning_*.csv (~20-40 min)
+python experiments/run_coverage.py --seeds 3             # calibration of d_hat + z*sigma -> results/coverage.csv (~5 min)
 ```
 
 Results are deterministic for a given seed; only wall-clock times and measured latencies
